@@ -1,11 +1,10 @@
 ! Title: SearXNG Public Instances Blocklist
 ! Description: Auto-generated daily from searxng/searx-instances
 ! Source: https://raw.githubusercontent.com/searxng/searx-instances/master/searxinstances/instances.yml
-! Domain count: 83
+! Domain count: 79
 !
 ||anonsearch.win^
 ||baresearch.org^
-||etsi.me^
 ||failsearx.culturanerd.it^
 ||find.xenorio.xyz^
 ||grep.vim.wtf^
@@ -22,6 +21,7 @@
 ||search.catboy.house^
 ||search.chocolatemoo53.com^
 ||search.ctq.ro^
+||search.dnslister.com^
 ||search.einfachzocken.eu^
 ||search.ethibox.fr^
 ||search.femboy.ad^
@@ -31,8 +31,6 @@
 ||search.jeremyh.xyz^
 ||search.liuzj.net^
 ||search.lumy.live^
-||search.mdosch.de^
-||search.mectov.my.id^
 ||search.minus27315.dev^
 ||search.mizuki.st^
 ||search.pereira.is^
@@ -57,7 +55,6 @@
 ||searx.oloke.xyz^
 ||searx.ononoki.org^
 ||searx.party^
-||searx.perennialte.ch^
 ||searx.redgarden.cv^
 ||searx.rhscz.eu^
 ||searx.ro^
@@ -71,7 +68,6 @@
 ||searxng.deggo.fyi^
 ||searxng.eshnetwork.space^
 ||searxng.gdebest.net^
-||searxng.gr^
 ||searxng.jaydenha.uk^
 ||searxng.moonshadow.dev^
 ||searxng.paralaxitaentomology.org^
