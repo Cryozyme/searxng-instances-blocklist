@@ -47,7 +47,7 @@
 ||search.yuri.llc^
 ||search.zina.dev^
 ||searx.dresden.network^
-||searx.githo.st^
+||searx.idler.me^
 ||searx.linxx.net^
 ||searx.mbuf.net^
 ||searx.mxchange.org^
