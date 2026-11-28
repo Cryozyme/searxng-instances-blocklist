@@ -17,7 +17,6 @@
 ||sear.lurx.net^
 ||search.anoni.net^
 ||search.banke.cloud^
-||search.bladerunn.in^
 ||search.catboy.house^
 ||search.chocolatemoo53.com^
 ||search.ctq.ro^
@@ -27,6 +26,7 @@
 ||search.femboy.ad^
 ||search.hbubli.cc^
 ||search.im-in.space^
+||search.incyberia.net^
 ||search.inetol.net^
 ||search.jeremyh.xyz^
 ||search.liuzj.net^
