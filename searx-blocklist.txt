@@ -1,7 +1,7 @@
 ! Title: SearXNG Public Instances Blocklist
 ! Description: Auto-generated daily from searxng/searx-instances
 ! Source: https://raw.githubusercontent.com/searxng/searx-instances/master/searxinstances/instances.yml
-! Domain count: 80
+! Domain count: 79
 !
 ||anonsearch.win^
 ||baresearch.org^
@@ -19,7 +19,6 @@
 ||search.banke.cloud^
 ||search.catboy.house^
 ||search.chocolatemoo53.com^
-||search.ctq.ro^
 ||search.dnslister.com^
 ||search.einfachzocken.eu^
 ||search.ethibox.fr^
